@@ -1,0 +1,19 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor junk
+.vscode/
+.idea/
+*.swp
+
+# Local env/secrets
+.env
+.env.*
+
+# Common build/dependency output (stack TBD)
+node_modules/
+dist/
+build/
+__pycache__/
+*.log
